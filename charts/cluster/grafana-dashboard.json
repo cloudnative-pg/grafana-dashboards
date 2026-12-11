@@ -2598,19 +2598,11 @@
           "mappings": [],
           "thresholds": {
             "mode": "absolute",
-            "steps": [
-              {
-                "color": "green",
-                "value": null
-              },
-              {
-                "color": "#EAB839",
-                "value": 60000000000
-              },
-              {
-                "color": "red",
-                "value": 80000000000
-              }
+              "steps": [
+                {
+                  "color": "blue",
+                  "value": 0
+                }
             ]
           },
           "unit": "decbytes",

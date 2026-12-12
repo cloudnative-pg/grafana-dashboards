@@ -117,7 +117,8 @@
       "includeVars": false,
       "keepTime": false,
       "tags": [
-        "cloudnativepg"
+        "cloudnativepg",
+        "cloudnativepg-dashboard"
       ],
       "targetBlank": false,
       "title": "Related Dashboards",
